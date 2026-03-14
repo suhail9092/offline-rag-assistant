@@ -1,0 +1,27 @@
+[
+  {
+    "query": "What is the main topic covered in the documents?",
+    "expected_answer": "",
+    "expected_source": ""
+  },
+  {
+    "query": "What are the key concepts explained in the first chapter?",
+    "expected_answer": "",
+    "expected_source": ""
+  },
+  {
+    "query": "Summarize the methodology described in the research.",
+    "expected_answer": "",
+    "expected_source": ""
+  },
+  {
+    "query": "What conclusions were drawn from the study?",
+    "expected_answer": "",
+    "expected_source": ""
+  },
+  {
+    "query": "List the tools or technologies mentioned in the documents.",
+    "expected_answer": "",
+    "expected_source": ""
+  }
+]

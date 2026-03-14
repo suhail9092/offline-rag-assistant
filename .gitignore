@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+rag_env/
+venv/
+.env
+
+# Models & Vector DB (Huge Files)
+models/
+vectordb/
+chunks.pkl
+metadata.pkl
+faiss_index.bin
+faiss_index.index
+
+# Logs & Cache
+logs/
+cache/
+*.log
+
+# Docker
+.dockerignore
+docker-compose.yml 
+# Keep docker-compose if you want others to run it via Docker, but normally .env goes here instead.
+
+# IDEs
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Archiving scripts output
+*.zip
